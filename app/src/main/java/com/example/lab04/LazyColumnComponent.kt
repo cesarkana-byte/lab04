@@ -12,7 +12,7 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun LazyColumnComponent() {
     val lista = listOf("Uno", "Dos", "Tres")
-
+    Text("Cambio desde main")
     LazyColumn {
         items(lista) {
             Text(
